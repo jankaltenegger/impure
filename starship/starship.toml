@@ -1,0 +1,23 @@
+format = "[╔](#ffffff)[](bg:#3b4252 fg:#4c566a)$directory[](#a3aed2)$fill$time$line_break[╚](#ffffff)$character"
+
+[character]
+format = " 󱄅 "
+
+[directory]
+format = "[$path ]($style)"
+style = "fg:#e3e5e5 bg:#3b4252"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[fill]
+symbol = " "
+
+[separator]
+symbol = ""
+
+[time]
+disabled = false
+format = "[ $time]($style)"
+style = "italic dimmed white"
+time_format = "%R"
+utc_time_offset = "local"
